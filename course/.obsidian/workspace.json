@@ -1,0 +1,226 @@
+{
+  "main": {
+    "id": "42abdc4efeee9ed3",
+    "type": "split",
+    "children": [
+      {
+        "id": "5849198525fdbb31",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "38b933cada92d4a7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "documentation/debian 12/docs/instalation-apache.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "instalation-apache"
+            }
+          },
+          {
+            "id": "3b7eae49852502fd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "format-penulisan.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "format-penulisan"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "9e0850138eedf102",
+    "type": "split",
+    "children": [
+      {
+        "id": "4c2c962ae405cabf",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6efabacacd736d26",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "44e80877797bab99",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "5d091c5d62d865e6",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "bbc99d566497719a",
+    "type": "split",
+    "children": [
+      {
+        "id": "b324fa1d58b811c9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "82dbe682667da61f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "format-penulisan.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for format-penulisan"
+            }
+          },
+          {
+            "id": "7b6aadefed3cb991",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "format-penulisan.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from format-penulisan"
+            }
+          },
+          {
+            "id": "23ceb42f436dc4a1",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "27e019ea9e882d81",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "format-penulisan.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of format-penulisan"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "3b7eae49852502fd",
+  "lastOpenFiles": [
+    "documentation/debian 12/docs/instalation-apache.md",
+    "format-penulisan.md",
+    "documentation/arch/docs/instalation-vscode.md",
+    "documentation/arch/docs/instalation-python.md",
+    "documentation/arch/docs/instalation-php.md",
+    "documentation/arch/docs/instalation-nodejs.md",
+    "documentation/arch/docs/instalation-mongodb.md",
+    "documentation/arch/docs/instalation-mariadb.md",
+    "documentation/arch/docs/instalation-golang.md",
+    "documentation/arch/docs/instalation-apache.md",
+    "documentation/arch/media",
+    "documentation/arch/docs",
+    "documentation/arch",
+    "documentation/arch/docs/instalation-apache.md",
+    "documentation/arch/docs/instalation-vscode.md",
+    "documentation/arch/docs/instalation-mongodb.md",
+    "documentation/arch/docs/instalation-mariadb.md",
+    "documentation/arch/docs/instalation-python.md",
+    "documentation/arch/docs/instalation-php.md",
+    "documentation/arch/docs/instalation-nodejs.md",
+    "documentation/arch/docs/instalation-golang.md",
+    "yuros/2025/debian/Readme.md",
+    "documentation/windows 11/docs/instalation-vscode.md",
+    "documentation/windows 11/docs/instalation-python.md",
+    "documentation/windows 11/docs/instalation-php.md",
+    "documentation/windows 11/docs/instalation-nodejs.md",
+    "documentation/windows 11/docs/instalation-mongodb.md",
+    "documentation/windows 11/docs/instalation-mariadb.md",
+    "documentation/windows 11/docs/instalation-golang.md",
+    "documentation/windows 11/media",
+    "documentation/windows 11/docs",
+    "documentation/windows 11",
+    "documentation/kali/media",
+    "documentation/kali/docs",
+    "documentation/kali",
+    "documentation/arch/media"
+  ]
+}
